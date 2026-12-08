@@ -13,3 +13,4 @@ test('invalid credentials show a login error', async ({ page }) => {
   await page.getByRole('button', { name: 'Login' }).click();
   await expect(page.getByText('Invalid credentials')).toBeVisible();
 });
+
